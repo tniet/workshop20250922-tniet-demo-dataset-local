@@ -2,5 +2,5 @@
   "input": "/home/tniet/project/lab-data-workflow-workshop-1/demo_dataset/data/input.csv",
   "output": "/home/tniet/project/lab-data-workflow-workshop-1/demo_dataset/outputs/processed.csv",
   "seed": 42,
-  "timestamp": "2025-10-16T18:05:36.960585Z"
+  "timestamp": "2025-10-16T18:07:23.399633Z"
 }
